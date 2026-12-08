@@ -7,7 +7,7 @@
 # Schema version of this file. The installers copy it to seed config.yaml, and
 # `hermes update` uses it to know which one-time migrations the file already
 # has. Hermes manages it: do not copy it into another config.
-_config_version: 54
+_config_version: 56
 
 # =============================================================================
 # Database Configuration
@@ -72,6 +72,7 @@ plugins:
   enabled:
     - disk-cleanup
     - gmail
+    - hermes-mobile-app-connector
     - orca-status
   disabled: []
 model:
@@ -1741,6 +1742,8 @@ display:
     enabled: true
     slug: 'doro-pink-pup-2'
     scale: 0.45
+  in_app_tips: false
+  in_app_tours: false
 telemetry:
   shared_metrics:
     enabled: true
@@ -2392,3 +2395,5 @@ providers:
     key_env: HERMES_CUSTOM_FREELLM_API_KEY
 approvals:
   mode: "off"
+_default_plugins_installed:
+  - hermes-mobile-app-connector

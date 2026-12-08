@@ -16,7 +16,7 @@
     "view_count": 5
   },
   "brand-image-sourcing": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:43.005715+00:00",
     "created_at": "2026-10-24T03:31:09.988405+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -27,7 +27,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 13,
     "view_count": 13
   },
@@ -43,12 +43,12 @@
     "patch_count": 17,
     "patch_generation": 17,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 24,
     "view_count": 24
   },
   "changeover-video-production": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:43.241183+00:00",
     "created_at": "2026-10-31T04:32:48.873686+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -59,7 +59,7 @@
     "patch_count": 21,
     "patch_generation": 21,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 26,
     "view_count": 26
   },
@@ -91,7 +91,7 @@
     "patch_count": 11,
     "patch_generation": 11,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 22,
     "view_count": 22
   },
@@ -107,7 +107,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 1,
     "view_count": 1
   },
@@ -139,12 +139,12 @@
     "patch_count": 8,
     "patch_generation": 8,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 14,
     "view_count": 14
   },
   "expo-eas-deployment": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:43.735498+00:00",
     "created_at": "2026-10-24T03:07:45.882554+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -155,12 +155,12 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 2,
     "view_count": 2
   },
   "ffmpeg-video-composition": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:43.961912+00:00",
     "created_at": "2026-10-30T07:47:22.624911+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -171,7 +171,7 @@
     "patch_count": 3,
     "patch_generation": 3,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 8,
     "view_count": 8
   },
@@ -240,7 +240,7 @@
     "view_count": 1
   },
   "oee-semi-append": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:44.229320+00:00",
     "created_at": "2026-11-03T01:42:10.519551+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -251,7 +251,7 @@
     "patch_count": 5,
     "patch_generation": 5,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 13,
     "view_count": 13
   },
@@ -272,7 +272,7 @@
     "view_count": 3
   },
   "oracle-database-debugging": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:44.449475+00:00",
     "created_at": "2026-10-24T06:54:42.977274+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -283,12 +283,12 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 1,
     "view_count": 1
   },
   "pbix-designer": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:44.706120+00:00",
     "created_at": "2026-10-24T02:09:39.251483+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -299,7 +299,7 @@
     "patch_count": 21,
     "patch_generation": 21,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 20,
     "view_count": 20
   },
@@ -336,7 +336,7 @@
     "view_count": 2
   },
   "security-audit": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:44.994859+00:00",
     "created_at": "2026-10-23T08:52:28.026666+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -347,12 +347,12 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 1,
     "view_count": 1
   },
   "single-html-app-data-edit": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:45.286651+00:00",
     "created_at": "2026-10-30T03:24:37.996324+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -363,7 +363,7 @@
     "patch_count": 5,
     "patch_generation": 5,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 6,
     "view_count": 6
   },
@@ -379,12 +379,12 @@
     "patch_count": 8,
     "patch_generation": 8,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 8,
     "view_count": 8
   },
   "static-html-dashboard-edit": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:45.697413+00:00",
     "created_at": "2026-10-23T07:43:18.317768+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -395,12 +395,12 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 3,
     "view_count": 3
   },
   "supabase-schema": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:46.022291+00:00",
     "created_at": "2026-10-24T03:00:55.866911+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -411,7 +411,7 @@
     "patch_count": 3,
     "patch_generation": 3,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 10,
     "view_count": 10
   },
@@ -427,7 +427,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -459,12 +459,12 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 8,
     "view_count": 8
   },
   "windows-app-data-pipeline": {
-    "archived_at": null,
+    "archived_at": "2026-12-03T06:44:46.502722+00:00",
     "created_at": "2026-10-24T04:30:50.326071+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -475,7 +475,7 @@
     "patch_count": 3,
     "patch_generation": 3,
     "pinned": false,
-    "state": "active",
+    "state": "archived",
     "use_count": 6,
     "view_count": 6
   },
@@ -507,7 +507,7 @@
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 8,
     "view_count": 8
   }

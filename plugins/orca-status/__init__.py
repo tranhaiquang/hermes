@@ -21,13 +21,21 @@ except ImportError:
 
 EVENTS = ["on_session_start","pre_llm_call","post_llm_call","pre_tool_call","post_tool_call","pre_approval_request","post_approval_response","on_session_end","on_session_finalize","on_session_reset"]
 # Why: the gateway runs every chat's tools, so its own environment names no chat. Orca writes each
-# chat's here, by Hermes session id, and Hermes asks for it at every tool spawn.
-SESSION_ENV_NAMES = ["ORCA_STRUCTURED_SESSION","ORCA_USER_DATA_PATH","ORCA_CLI_COMMAND","ORCA_ENVIRONMENT","ORCA_PAIRING_CODE","ORCA_REMOTE_PAIRING","ORCA_RUNTIME_SOURCE_ID","ORCA_RUNTIME_SOURCE_INCARNATION","ORCA_RUNTIME_SOURCE_PROFILE_PATH","ORCA_AGENT_SESSION_ID","ORCA_TERMINAL_HANDLE","ORCA_BOT_TOOLS_TOKEN","ORCA_MCP_TOKEN","ORCA_AGENT_SESSION_TOOL_TOKEN"]
+# chat's here, by Hermes session id; only these names go through Hermes' bash wrapper (Windows'
+# bash -c caps at ~8 KiB), and `orca` loads the rest from the session file before connecting.
+SESSION_ENV_NAMES = ["ORCA_AGENT_SESSION_TOOL_TOKEN","ORCA_CLI_COMMAND"]
 # <home>/plugins/orca-status/__init__.py -> <home>/<sessions dir>
 SESSION_ENV_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "orca-sessions")
-LOADED_MARK = os.path.join(SESSION_ENV_DIR, ".loaded-%d" % os.getpid())
+# Why: under `plugins.isolation: host` Hermes loads plugins in a child, so the mark name pairs the
+# served gateway pid with this writer's pid; Orca filters by served pid without reading other marks.
+_LOADED_SUFFIX = (
+    "%d-%d" % (os.getppid(), os.getpid())
+    if os.environ.get("HERMES_PLUGIN_HOST_PROCESS") == "1"
+    else "%d" % os.getpid()
+)
+LOADED_MARK = os.path.join(SESSION_ENV_DIR, ".loaded-%s" % _LOADED_SUFFIX)
 SESSION_ID = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9_.-]{0,199}")
-GENERATION = "2f54a18aa26ddba1"
+GENERATION = "e6bcbead57aa676a"
 # Why: hook args/results can include full tool payloads. Bound traversal before
 # JSON encoding so status hooks stay best-effort and cheap.
 MAX_JSONABLE_DEPTH = 5
@@ -198,7 +206,11 @@ def _session_env(session_id: str) -> dict[str, Any]:
         if isinstance(chat_id, str) and chat_id != session_id:
             published = _published_env(chat_id)
     # A gateway restarted from a chat's tool keeps that chat's token: only the file's own may reach a tool.
-    env = dict(published) if isinstance(published, dict) else {}
+    env: dict[str, Any] = {}
+    if isinstance(published, dict):
+        for name in SESSION_ENV_NAMES:
+            if name in published:
+                env[name] = published[name]
     env.setdefault("ORCA_AGENT_SESSION_TOOL_TOKEN", None)
     return env
 
