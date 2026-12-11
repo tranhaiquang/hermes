@@ -32,7 +32,7 @@
     "view_count": 13
   },
   "bts-dashboard-ingestion": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T07:17:20.480450+00:00",
     "created_at": "2026-10-24T06:34:08.728699+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -43,7 +43,7 @@
     "patch_count": 17,
     "patch_generation": 17,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 24,
     "view_count": 24
   },
@@ -80,7 +80,7 @@
     "view_count": 2
   },
   "client-side-supabase-feature": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T07:17:20.679455+00:00",
     "created_at": "2026-10-26T04:32:50.206690+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -91,12 +91,12 @@
     "patch_count": 11,
     "patch_generation": 11,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 22,
     "view_count": 22
   },
   "cloudinary-upload": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T07:17:20.897425+00:00",
     "created_at": "2026-11-04T09:58:31.739882+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -107,7 +107,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 1,
     "view_count": 1
   },
@@ -128,7 +128,7 @@
     "view_count": 2
   },
   "csv-xlsx-data-pipeline": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T07:17:21.096494+00:00",
     "created_at": "2026-10-31T02:03:51.406472+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -139,7 +139,7 @@
     "patch_count": 8,
     "patch_generation": 8,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 14,
     "view_count": 14
   },
@@ -368,7 +368,7 @@
     "view_count": 6
   },
   "smed-supabase-integration": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T07:17:21.370940+00:00",
     "created_at": "2026-11-02T05:54:13.473001+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -379,7 +379,7 @@
     "patch_count": 8,
     "patch_generation": 8,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 8,
     "view_count": 8
   },
@@ -416,7 +416,7 @@
     "view_count": 10
   },
   "synthetic-record-generation": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T07:17:21.614120+00:00",
     "created_at": "2026-11-05T03:10:36.597386+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -427,7 +427,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 0,
     "view_count": 0
   },
@@ -448,7 +448,7 @@
     "view_count": 2
   },
   "web-artifact-generation": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T07:17:21.908617+00:00",
     "created_at": "2026-10-28T05:50:07.887128+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -459,7 +459,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 8,
     "view_count": 8
   },
@@ -496,7 +496,7 @@
     "view_count": 19
   },
   "xlsx-changeover-filling": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T07:17:22.199555+00:00",
     "created_at": "2026-10-30T05:55:19.035580+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -507,7 +507,7 @@
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 8,
     "view_count": 8
   }
