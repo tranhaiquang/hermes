@@ -163,7 +163,7 @@ terminal:
   # List more non-secret names here (default: none); names execute_code treats as credentials (…TOKEN,
   # …KEY, …SECRET, …PASSWORD, …AUTH, …DSN, …WEBHOOK, …CREDS, …BEARER, …COOKIE) and HERMES_* names
   # are never sent: pass secrets with `env_passthrough` instead.
-  client_env_passthrough: [ORCA_AGENT_PANE, ORCA_AGENT_LAUNCH, ORCA_TAB_ID, ORCA_WORKTREE_ID, ORCA_AGENT_HOOK_ENDPOINT, ORCA_AGENT_HOOK_ENV, ORCA_AGENT_HOOK_VERSION]   # e.g. ["GEM_HOME", "POETRY_HOME"]
+  client_env_passthrough: [ ORCA_AGENT_PANE, ORCA_AGENT_LAUNCH, ORCA_TAB_ID, ORCA_WORKTREE_ID, ORCA_AGENT_HOOK_ENDPOINT, ORCA_AGENT_HOOK_ENV, ORCA_AGENT_HOOK_VERSION, ORCA_TERMINAL_HANDLE, ORCA_RUNTIME_SOURCE_ID, ORCA_RUNTIME_SOURCE_INCARNATION, ORCA_RUNTIME_SOURCE_PROFILE_PATH, ORCA_STRUCTURED_SESSION, ORCA_CLI_COMMAND, ORCA_CLI_BIN_DIR, ORCA_USER_DATA_PATH, ORCA_WORKSPACE_ID ] # e.g. ["GEM_HOME", "POETRY_HOME"]
   # sudo_password: "hunter2"  # Optional: pipe a sudo password via sudo -S. SECURITY WARNING: plaintext.
   # sudo_password: ""         # Explicit empty password: try empty and never open the interactive sudo prompt.
 
